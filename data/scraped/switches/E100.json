@@ -1,0 +1,34 @@
+{
+  "product": "E100",
+  "category": "switches",
+  "sections": {
+    "datasheet": {
+      "url": "https://commandonetworks.com/switches/E100/datasheet",
+      "content": "COMMANDO Scout E100 Series Unmanaged Switches Data Sheet\nCOMMANDO Scout E100 Series switches are Unmanaged plastic, Plug and Play switches. It is an economical way for SOHO to take advantage of Gigabit Ethernet speeds while reducing energy consumption and minimizing noise output. This Series switches are available in 5 and 8 Fast and Gigabit Ethernet ports. Designed for operational simplicity to lower total cost of ownership, they enable scalable access layer home and small office operations.\nCOMMANDO Scout E100 Series switches can be quickly set up with plug and play with Zero Touch Provisioning with desktop enclosure. COMMANDO Scout E100 Series Unmanaged SOHO (Small Office/Home Office) Switches are designed for small business networks. The Unmanaged Switches empower your growing business with instant connectivity and reliable performance at a very affordable cost. All the RJ45 copper interfaces support 10/100Mbps & 10/100/1000Mbps Speed on all ports depending on models for high-speed network connectivity, auto-negotiation for optimal speed detection through RJ45 Category 5, 5e or 6 cables.\nCOMMANDO Scout E100 Series switches can identify and determine the correct transmission speed and half/full duplex mode of the attached devices. It also supports standard auto-MDI/MDI-X that can detect the type of connection to any Ethernet device without requiring special straight or crossover cables, Store-and-Forward forwarding scheme to ensure low latency and high data integrity.\nProduct Highlights\nCost efficient 5 and 8 Fast Ethernet ports 10/100Mbps and 10/100/1000Mbps Gigabit Ethernet switch models\n8-Pin RJ45 Ethernet ports ensuring efficient data transfer\nSupports Auto-Negotiation by auto sensing the link speed of a network device (either 10, 100, or 1000 Mbps) and intelligently adjusts for compatibility and optimal performance\nSupports Auto MDI/MDIX eliminates the need for crossover cables\nAll ports capable of Gigabit Ethernet connections and provide full speed of data transmission with (Auto-Negotiation/Auto MDI/MDIX) model\nPlug and play with zero configuration installation\nSupports Store-and-forward Switching\nSupports MAC address auto-learning and auto-aging\nBackplane Bandwidth: 1Gbps-16Gbps\nMAC address Table: 1K-4K\nMAC Address Auto-Learning and Auto-Aging\nSurge Protection ±2kV\nAll ports support jumbo frame transmission\nPlastic casing, compact, fan-less with desktop and wall-mounting design\nSupports Power down Idle Ports – When a computer or network equipment is idle or off, the corresponding port of a traditional switch will continue to consume considerable amount of power. However, COMMANDO Scout E100 Series switches can automatically detect the link status of each port and reduce the power consumption of ports that are idle.\nGreen Ethernet technology saving power up to 70%\nIEEE 802.3x flow control provides reliable data transfer\nEasy to Use\nFast Ethernet/ Gigabit Unmanaged SOHO Switch with Auto-negotiation on each port senses the link speed of a network device (10, 100, or 1000 Mbps) and intelligently adjusts for compatibility and optimal performance. Its compact size makes it ideal for desktops with limited space. Dynamic LED lights provide real-time work status display and basic fault diagnosis. Easy installation, Plug-and-play installation with no configuration required.\nAuto MDI / MDIX Capabilities\nAuto sensing/Auto 10/100 or 10/100/1000M ports with auto MDI / MDIX capabilities which also removes speed and duplex mismatches automatically as well as covers larger physical distance with copper pairs compared to other brands best switches.\nCompact, Fan-less, Desktop/Wall-mount Design\nSmall form-factor, fan-less design for silent operation. Perfect for noise sensitive SOHO environments. It’s plastic casing with Desktop as well as Wall-mounting design.\nCost Efficient\nScout E100 Series switches are most cost-efficient solution in 10/100M and 10/100/100M speed switches. Packed with performance needed in modern day SOHO environment, these switches can serve on real time high-speed performance with DC input power which covers larger physical distance with copper pairs compared to other switches in its class. These switches are reliable, conforms to international open standard and highly aesthetic in SOHO setup.\nGreen Technology\nIt features the energy-efficient Ethernet that can save power. It automatically adjusts power consumption according to the link status to limit the carbon footprint of your network. It also complies with RoHS, prohibiting the use of certain hazardous materials. Besides, most of the packaging material can be recycled and reused."
+    },
+    "features-and-benefits": {
+      "url": "https://commandonetworks.com/switches/E100/features-and-benefits",
+      "content": "Page Not Found\nThe page you are looking for doesn't exist or has been moved."
+    },
+    "software": {
+      "url": "https://commandonetworks.com/switches/E100/software",
+      "content": "Page Not Found\nThe page you are looking for doesn't exist or has been moved."
+    },
+    "hardware": {
+      "url": "https://commandonetworks.com/switches/E100/hardware",
+      "content": "Page Not Found\nThe page you are looking for doesn't exist or has been moved."
+    },
+    "specifications": {
+      "url": "https://commandonetworks.com/switches/E100/specifications",
+      "content": "Page Not Found\nThe page you are looking for doesn't exist or has been moved."
+    },
+    "support-and-warranty": {
+      "url": "https://commandonetworks.com/switches/E100/support-and-warranty",
+      "content": "Page Not Found\nThe page you are looking for doesn't exist or has been moved."
+    },
+    "ordering-information": {
+      "url": "https://commandonetworks.com/switches/E100/ordering-information",
+      "content": "Page Not Found\nThe page you are looking for doesn't exist or has been moved."
+    }
+  }
+}

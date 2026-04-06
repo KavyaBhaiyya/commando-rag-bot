@@ -1,0 +1,122 @@
+Product: E1100
+Category: switches
+============================================================
+
+
+### DATASHEET ###
+Source: https://commandonetworks.com/switches/E1100/datasheet
+
+COMMANDO Scout E1100 Series Unmanaged AI Switches Data Sheet
+COMMANDO Scout E1100 Series Unmanaged AI Switches are ideal for small to large-sized businesses, Internet cafes, hotels, schools, and suitable for surveillance. They are easy to install and maintain and provide rich services, helping customers build secure, reliable, and high-performance networks with various AI functions modes like VLAN , Extend , QoS & PoE with Link pass though function which prevents data loss in case of link failure. It is an economical way to take advantage of high performance fiber/copper 10G/1G or 10GE/1GE ports which helps it to meet the requirement of High end campus LAN, Metro/Enterprise networks. Each switch is capable to deliver 15.4W PoE, 30W PoE+ power on all ports as well as PoE/PoE+ with power budget up to 600W capability while reducing energy consumption and minimizing noise. This Series switches are available in PoE as well as non PoE with 8, 24 & 48 Gigabit Ethernet ports with fixed 10GE or 1GE copper/ 10G or 1G Fiber Uplinks having enclosure type desktop, rack/wall mountable-1U depending on switch model. Designed for operational simplicity to lower total cost of ownership, they enable scalable access layer office and home operations.
+It can be quickly set up with plug and play with Zero Touch Provisioning. This Unmanaged AI Switches empower your growing business instant flexibility with copper as well as fiber ports connectivity along with PoE/PoE+ reliable performance at a very affordable cost. This switch provides high-speed network connectivity, auto-negotiation for optimal speed detection through RJ45 Category 5, 5e or 6 cables and supports up to 250m cable distance.
+It can identify and determine the correct transmission speed and half/full duplex mode of the attached devices. It also supports standard Auto-MDI/MDI-X that can detect the type of connection to any Ethernet device without requiring special straight or crossover cables, Store-and-Forward forwarding scheme to ensure low latency and high data integrity.
+It supports Energy Efficient Ethernet (EEE), which enables the switch to enter a power-saving mode when traffic is light. Switches can smartly automatically adjust the PoE/PoE+ power output for transmissions based on the cable length for PoE/PoE+ devices connected. It can also set any ports that are not transmitting traffic to sleep mode.
+Product Highlights
+Supports AI VLAN Mode where Ports 1 to 8 are isolated from each other. It can effectively suppress network storms and improve network performance.
+Supports AI Extend Mode designed for monitoring application scenarios, 1-8 supports 250M distance PoE power supply.
+Supports AI QoS Mode which allows video data can be processed preferentially in the network. Ensure the video data is not stuck, smoother and without delay.
+Supports AI PoE Mode with 24 hours automatic detection of POE device port working condition. An abnormal device is automatically restarted.
+8 to 48 x 10/100/1000Mbps Ethernet Ports PoE or Non PoE models along with fixed 10G or 1G fiber/ 10GE or 1GE copper Uplinks
+Support fixed uplinks having capacity 10G/1G or 10GE/1GE ports to meet requirement in surveillance and IOT networks which cover up to 80Km with fiber connectivity of SFP+/SFP of 10G/1G modules and also supports 10GE/1GE copper modules.
+Power over Ethernet (PoE) / Power over Ethernet plus (PoE+) models to provide power on all ports to IEEE 802.3af and IEEE 802.3at (15.4W, 30W) capable devices including Wireless AP, Bridges, IoT etc. according to the power budget Up to 600W along with backward compatibility.
+All ports have PoE/PoE+ capability and 30W Max Per port.
+PD detection will automatically detect and provide required power for your PoE/PoE+ devices.
+Support Fanless or Up to 3 temperature-controlled FAN speed adjustment technology with maintenance redundancy and help to build a green and energy saving switches.
+Automatically adjust the PoE/PoE+ power for connected PoE devices based on the cable length and supports up to 250m of cable length.
+Backplane Bandwidth: 60Gbps to 216Gbps
+MAC address Table: 8000 to 16000 entries
+MAC Address Auto-Learning and Auto-Aging
+Easy Installation, Plug-and-play installation with no configuration required
+Support Store-and-forward Switching
+Enclosure Type Desktop, Rack/Wall mountable - 1U.
+Surge protection ±4 kV
+All ports support jumbo frame of size 10000 bytes transmission.
+All 8 to 48 ports support auto-negotiation and auto MDI/MDIX.
+All ports capable of Gigabit Ethernet connections and provide full speed of data transferring with (Auto-Negotiation/Auto MDI/MDIX) model based.
+Plug and Play design simplifies installation with self-adaption.
+Desktop as well standard rack mountable option along with up to 3 fans or fan-less option, silent design with Small form-factor. Perfect for noise sensitive environments.
+Energy-Saving by Energy Efficient Ethernet (EEE), which enables the switch to enter a power-saving mode when traffic is light.
+With Zero Touch Provisioning: Plug and play and no setup.
+Affordable, Easy-to-Use Switches for Small Business Networks, with Zero Configuration Required
+AI VLAN Mode
+AI VLAN is essentially port isolation on each of PoE ports. All PoE ports are only able to communicate with the uplink when enabled. This can be useful when scenario requires multiple clients to connect to a common L2 network but should not be able to connect to each other which ultimately improves security. The AI VLAN mode used in surveillance and CCTV applications and not like the VLANs of common manageable switches that support VLAN tagging. When this mode is activated, then enable port cannot access the cameras or devices connected to the rest of the ports, thus increasing its privacy and avoiding brute force attacks for its access. It is not designed to size or compartmentalize networks like the VLANs of a conventional switch, nor does it allow you to change the VLAN they use to work with other existing VLANs on the network into which they may be incorporated. VLAN mode enable ports are isolated from each other. It can effectively suppress network storms and improve network performance.
+AI QoS Mode
+Most unmanaged switches do not use or can change QoS. The traffic passes unaltered. This Switch ensure certain applications and data flows are prioritized with built-in Quality of Service (QoS) features to ensure certain applications traffic to be prioritized. When AI QoS is enabled on the 8 port models, all ports will prioritize video and VoIP traffic flows over others. If this mode is enabled on 24 and 48 port models, only ports 1-8 will be prioritized and all others will get a lower priority. The voice, video and data can be processed preferentially in the network to ensure the video data is not stuck, and visibility is smoother with no delay.
+AI PoE Mode
+If a port is not passing traffic for a certain amount of time, the switch will reboot on that specific port in 2 minutes. This is an automated process which can save lots of time on troubleshooting. 24 hours automatic detection of POE device port working condition. An abnormal device is automatically restarted.
+AI Extend Mode
+State of art quality switches that can serve real time high-speed performance which covers longer physical distance up to 250 meters with copper pairs compared to other brands switches. AI Extend Mode is ideal for surveillance system, as generally IP cameras require up to 10Mbps speed to work. With AI Extend Mode enabled, it allows you more flexibility to place surveillance devices up to 250m from switch, making it easier and more cost effective to cover a large copper cable area and perfectly suitable for Surveillance purpose. The downside is that port speeds will be limited to only 10Mbps. This feature is suitable for situations for situations where PD is away more than 100m and up to 250m distance.
+LFP (Link Fault Pass-through) function
+It is built-in monitoring feature for easily tracing the network link failure. LFP function can enhance the integrity and conformity of the Fiber linking to improve the maintainability of the network.
+10G Uplinks
+10G copper/fiber Uplink supports high speed networking requirement and reduces copper cabling investment and improves network backbone. It supports high-speed access to the network backbone or data center environment. This provides great resiliency, relieves congestion associated with bandwidth-intensive applications, and guarantees smooth hassle-free data transmission.
+Compact Design with Flexibility of additional ports
+The switches provide additional deployment flexibility, fiber connectivity for easy expansion of your networks up to 80Km with fiber connectivity. So, you can directly connect to a high-performance storage server or deploy a long-distance uplink to another switch.
+Easy to Use
+COMMANDO Scout E1100 Series Switches are easy to use and manage. All switches are Plug-and-Play devices that requires zero configuration, so setup is simple and hassle-free. Auto MDI/MDI-X crossover on all ports eliminate the need for crossover cables or uplink ports. Auto-Negotiation on each port senses the link speed of a network device (either 10, 100 or 1000) and smartly adjusts for compatibility and optimal performance. Its compact size makes it ideal for desktops as well as rackmount with limited space. Dynamic LED lights provide real-time work status display and basic fault diagnosis.
+PoE/PoE+ Capabilities
+Scout E1100 Series Unmanaged AI Switches are high power switches and support up to 600W (PoE/PoE+) Power Budget. This Series switches smartly adjust IEEE802.3af / IEEE802.3at PoE/PoE+ (up to 30 Watts per port). All ports in PoE/PoE+ capable switch allows Power-over-Ethernet (PoE /PoE+) to connect and power PoE/PoE+ capable cameras, Wireless access points, VoIP phones, IoT and all PoE/PoE+ capable devices using just Ethernet cabling.
+Auto MDIX Capabilities
+Auto sensing/Auto PoE/PoE+ 10/100/1000 ports with auto MDIX capabilities which also removes speed and duplex mismatches automatically as well as covers larger physical distance with copper pairs compared to other brands best switches.
+Compact and Silent Performance
+It comes with one or 3 fans or fan-less models with Small form-factor, compact PoE/PoE+ switch operates quietly, making it ideal for use in virtually any room or office. Perfect for noise sensitive environments. Fan based Switches have Temperature and load based fan speed control combines accurate monitoring with minimized system acoustic noise. The Fan based switches also feature built-in smart fans that monitor and detect temperature changes, adjusting the fan speed for maximum efficiency. At lower temperatures, the fans run at a lower speed, reducing both the power consumption and noise output of the switch.
+Compact design with flexibility of additional ports
+It Provides additional deployment flexibility, fiber connectivity with separate extra flexible ports or combo ports options for easy expansion of your networks. So, you can directly connect to a high-performance storage server or deploy a long-distance uplink to another switch.
+Support uninterrupted critical network infrastructure
+It has AC input power which protect from power surges through their inline power supply automatically and have in build Surge protection of ±4KV. With this feature protect on cost and the impact to your business by losing these network devices and thus the users/servers connected to them.
+Auto MDIX Capabilities
+Auto sensing/Auto PoE/PoE+ 10/100/1000 ports with auto MDIX capabilities which also removes speed and duplex mismatches automatically as well as covers larger physical distance with copper pairs compared to other brands best switches.
+Cost Efficient
+State of art quality product that can serve on real time high-speed Performance with AC input power which covers larger physical distance with copper pairs compared to other brands best switches and are highly reliable, conformance to international open standards, durable, serviceable, aesthetics, perceived quality, enhanced performance with larger range with copper cables up to 250m and usability leads to value to money.
+Green Technology
+It features the energy-efficient Ethernet that can save power. It automatically adjusts power consumption according to the link status to limit the carbon footprint of your network. It also complies with RoHS, prohibiting the use of certain hazardous materials. Besides that most of the packaging material can be recycled and reused.
+
+------------------------------------------------------------
+
+### FEATURES-AND-BENEFITS ###
+Source: https://commandonetworks.com/switches/E1100/features-and-benefits
+
+Page Not Found
+The page you are looking for doesn't exist or has been moved.
+
+------------------------------------------------------------
+
+### SOFTWARE ###
+Source: https://commandonetworks.com/switches/E1100/software
+
+Page Not Found
+The page you are looking for doesn't exist or has been moved.
+
+------------------------------------------------------------
+
+### HARDWARE ###
+Source: https://commandonetworks.com/switches/E1100/hardware
+
+Page Not Found
+The page you are looking for doesn't exist or has been moved.
+
+------------------------------------------------------------
+
+### SPECIFICATIONS ###
+Source: https://commandonetworks.com/switches/E1100/specifications
+
+Page Not Found
+The page you are looking for doesn't exist or has been moved.
+
+------------------------------------------------------------
+
+### SUPPORT-AND-WARRANTY ###
+Source: https://commandonetworks.com/switches/E1100/support-and-warranty
+
+Page Not Found
+The page you are looking for doesn't exist or has been moved.
+
+------------------------------------------------------------
+
+### ORDERING-INFORMATION ###
+Source: https://commandonetworks.com/switches/E1100/ordering-information
+
+Page Not Found
+The page you are looking for doesn't exist or has been moved.
+
+------------------------------------------------------------
